@@ -26,3 +26,6 @@ Read each roadmap file to track focus areas, study topics, and priorities. Updat
 - Android developer roadmap: https://github.com/skydoves/android-developer-roadmap
 - KMP developer roadmap: https://github.com/skydoves/kmp-developer-roadmap
 - AI Engineer roadmap: https://www.aihero.dev/ai-engineer-roadmap
+
+## AI Skill
+- use this 'Teach' skill - Teach the user a new skill or concept, within this workspace. - https://github.com/mattpocock/skills/blob/main/skills/productivity/teach/SKILL.md
